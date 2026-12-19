@@ -1,0 +1,13 @@
+@media(min-width:960px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gallery [hidden],.gallery-count[hidden]{display:none}
+.gallery-count{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+.gallery .photo-button{display:block}
+.gallery .feature-photo img{display:block;width:100%;height:auto}
+.lightbox-bar{display:flex;justify-content:space-between;align-items:center;gap:.45rem;padding:.55rem}
+.lightbox-bar .close{margin:0}
+.lightbox-nav{display:flex;gap:.35rem}
+.lightbox-nav button{min-width:2.6rem}
+.lightbox-nav button:disabled{opacity:.4}
+.programme-photo{margin:0;background:var(--deep);color:white}
+.programme-photo img{display:block;width:100%;max-height:300px;object-fit:contain}
+.programme-photo figcaption{padding:.6rem .9rem;font-size:.82rem}
