@@ -1,0 +1,15 @@
+.programme-card-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--deep,#10392e)}
+.programme-badge{display:block;max-width:115px;height:auto;margin:0 0 .8rem}
+.programme-gallery-link{color:inherit;text-decoration:underline}
+.logo-carousel{min-width:0;margin:1.4rem 0 .75rem}
+.logo-viewport{overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;padding:.15rem .1rem .65rem;scrollbar-width:thin}
+.logo-viewport:focus-visible{outline:2px solid #075c4e;outline-offset:3px}
+.logo-strip{list-style:none;padding:0;margin:0;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - .65rem)/2);gap:.65rem}
+.logo-tile{box-sizing:border-box;scroll-snap-align:start;display:grid;grid-template-rows:clamp(64px,13vw,118px) auto;align-content:center;gap:.65rem;align-items:center;min-width:0;padding:clamp(.55rem,1.6vw,1.05rem);border:1px solid #d7e1d9;border-radius:12px;background:#fff;text-align:center;color:#18332b;font-size:clamp(.74rem,1.3vw,.94rem);font-weight:700;line-height:1.22;min-height:9.25rem}
+.logo-tile img{display:block;width:100%;height:100%;object-fit:contain}
+.logo-controls{display:flex;justify-content:flex-end;gap:.4rem;margin:.5rem 0}
+.logo-controls[hidden]{display:none}
+.logo-controls .pill{padding:.48rem .8rem;min-height:44px;cursor:pointer}
+.partner-directory summary{cursor:pointer;font-weight:750;margin:1rem 0}
+@media(min-width:720px){.logo-strip{grid-auto-columns:calc((100% - 1.3rem)/3)}}
+@media(min-width:1050px){.logo-strip{grid-auto-columns:calc((100% - 1.95rem)/4)}}
