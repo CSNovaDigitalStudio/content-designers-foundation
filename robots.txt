@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.contentdesignersfoundation.co.za/sitemap.xml
